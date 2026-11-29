@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式
-# 自动生成于 2026-11-28 05:51:10
+# 自动生成于 2026-11-29 04:59:41
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国外域名规则（共 4698 个域名）
+# 国外域名规则（共 4699 个域名）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/0rz.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -3609,6 +3609,7 @@
 [/soubory.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/soulcaliburhentai.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/soulogic.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/soundcloud.cloud/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/soundcloud.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/soundofhope.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/soundon.fm/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
