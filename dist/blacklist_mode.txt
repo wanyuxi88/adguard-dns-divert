@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式
-# 自动生成于 2026-11-29 04:59:41
+# 自动生成于 2026-11-30 05:39:36
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国外域名规则（共 4699 个域名）
+# 国外域名规则（共 4702 个域名）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/0rz.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -161,6 +161,7 @@
 [/ai/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/ai.dev/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/ai.studio/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/aicu.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aidc.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aihub.top/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/aiosearch.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -990,6 +991,7 @@
 [/daliulian.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danbooru.donmai.us/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/danke4china.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/danmakus.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/darmau.co/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/darpa.mil/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/darrenliuwei.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -3620,6 +3622,7 @@
 [/southnews.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/southpark.cc.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/sowers.org.hk/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/spacedesk.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spaceforce.mil/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spaces.hightail.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/spacex.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
