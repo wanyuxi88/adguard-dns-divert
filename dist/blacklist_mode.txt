@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式
-# 自动生成于 2026-12-03 23:13:29
+# 自动生成于 2026-12-04 12:26:26
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国外域名规则（共 4702 个域名）
+# 国外域名规则（共 4705 个域名）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/0rz.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -3278,6 +3278,7 @@
 [/pximg.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/python.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/qbittorrent.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/qgcmz.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/qgirl.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/qi-gong.me/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/qianbai.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -4323,6 +4324,7 @@
 [/w-pool.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/w3s.link/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/waffle1999.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/waifulabs.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/wainao.me/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/walletconnect.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/walletconnect.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -4562,6 +4564,7 @@
 [/xn--noss43i.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/xn--oiq.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/xn--p8j9a0d9c9a.xn--q9jyb4c/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/xn--tiq30f9x7a5ym3tz.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/xn--u2u927b.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/xn--vuqv2cf7wzyig79c.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/xnpool.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
