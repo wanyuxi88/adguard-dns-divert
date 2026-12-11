@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 白名单模式
-# 自动生成于 2026-12-10 12:29:07
+# 自动生成于 2026-12-11 13:10:21
 # 白名单模式：命中国内域名走国内DNS，其他走国外DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@ https://dns.google/dns-query
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国内域名规则（共 108444 个域名）
+# 国内域名规则（共 108372 个域名）
 #==================================================
 [/0.xn--czrs0t/]218.2.2.2 218.4.4.4
 [/0.xn--unup4y/]218.2.2.2 218.4.4.4
@@ -311,7 +311,6 @@ https://dns.google/dns-query
 [/027cloud.com/]218.2.2.2 218.4.4.4
 [/027dir.com/]218.2.2.2 218.4.4.4
 [/027eat.com/]218.2.2.2 218.4.4.4
-[/027hpedu.com/]218.2.2.2 218.4.4.4
 [/027hpit.com/]218.2.2.2 218.4.4.4
 [/027htxt.com/]218.2.2.2 218.4.4.4
 [/027hxzy.com/]218.2.2.2 218.4.4.4
@@ -1026,7 +1025,6 @@ https://dns.google/dns-query
 [/1000my.com/]218.2.2.2 218.4.4.4
 [/1000phone.com/]218.2.2.2 218.4.4.4
 [/1000phone.net/]218.2.2.2 218.4.4.4
-[/1000plan.org/]218.2.2.2 218.4.4.4
 [/1000qm.vip/]218.2.2.2 218.4.4.4
 [/1000qs.com/]218.2.2.2 218.4.4.4
 [/1000su.com/]218.2.2.2 218.4.4.4
@@ -1806,7 +1804,6 @@ https://dns.google/dns-query
 [/1685188.com/]218.2.2.2 218.4.4.4
 [/1686888.com/]218.2.2.2 218.4.4.4
 [/1688.com/]218.2.2.2 218.4.4.4
-[/1688.xn--unup4y/]218.2.2.2 218.4.4.4
 [/1688.xn--vhquv/]218.2.2.2 218.4.4.4
 [/16885.com/]218.2.2.2 218.4.4.4
 [/16886000.com/]218.2.2.2 218.4.4.4
@@ -3415,7 +3412,6 @@ https://dns.google/dns-query
 [/350200.com/]218.2.2.2 218.4.4.4
 [/3503.com/]218.2.2.2 218.4.4.4
 [/35091.cc/]218.2.2.2 218.4.4.4
-[/350abc.net/]218.2.2.2 218.4.4.4
 [/350c.com/]218.2.2.2 218.4.4.4
 [/3516w.com/]218.2.2.2 218.4.4.4
 [/35195.vip/]218.2.2.2 218.4.4.4
@@ -4891,7 +4887,6 @@ https://dns.google/dns-query
 [/51link.com/]218.2.2.2 218.4.4.4
 [/51liucheng.com/]218.2.2.2 218.4.4.4
 [/51losangeles.com/]218.2.2.2 218.4.4.4
-[/51lxrc.com/]218.2.2.2 218.4.4.4
 [/51lzr.com/]218.2.2.2 218.4.4.4
 [/51mag.com/]218.2.2.2 218.4.4.4
 [/51maiquan.com/]218.2.2.2 218.4.4.4
@@ -5167,7 +5162,6 @@ https://dns.google/dns-query
 [/51zyzy.com/]218.2.2.2 218.4.4.4
 [/51zzyjs.com/]218.2.2.2 218.4.4.4
 [/52-ic.com/]218.2.2.2 218.4.4.4
-[/52.vip/]218.2.2.2 218.4.4.4
 [/520.com/]218.2.2.2 218.4.4.4
 [/520.net/]218.2.2.2 218.4.4.4
 [/520.skin/]218.2.2.2 218.4.4.4
@@ -7155,7 +7149,6 @@ https://dns.google/dns-query
 [/800pharm.com/]218.2.2.2 218.4.4.4
 [/800tuan.com/]218.2.2.2 218.4.4.4
 [/800tzw.com/]218.2.2.2 218.4.4.4
-[/800vdc.com/]218.2.2.2 218.4.4.4
 [/800wen.com/]218.2.2.2 218.4.4.4
 [/800xiaoshuo.com/]218.2.2.2 218.4.4.4
 [/800xs.net/]218.2.2.2 218.4.4.4
@@ -7186,7 +7179,6 @@ https://dns.google/dns-query
 [/80982.org/]218.2.2.2 218.4.4.4
 [/80baicai.biz/]218.2.2.2 218.4.4.4
 [/80bi.com/]218.2.2.2 218.4.4.4
-[/80cz.net/]218.2.2.2 218.4.4.4
 [/80data.net/]218.2.2.2 218.4.4.4
 [/80day.com/]218.2.2.2 218.4.4.4
 [/80dongli.com/]218.2.2.2 218.4.4.4
@@ -7416,7 +7408,6 @@ https://dns.google/dns-query
 [/87131.vip/]218.2.2.2 218.4.4.4
 [/87161.vip/]218.2.2.2 218.4.4.4
 [/87188718.com/]218.2.2.2 218.4.4.4
-[/8732365.com/]218.2.2.2 218.4.4.4
 [/8756s.com/]218.2.2.2 218.4.4.4
 [/875902.vip/]218.2.2.2 218.4.4.4
 [/8767.com/]218.2.2.2 218.4.4.4
@@ -7439,7 +7430,6 @@ https://dns.google/dns-query
 [/87yy.com/]218.2.2.2 218.4.4.4
 [/88-z.com/]218.2.2.2 218.4.4.4
 [/88.com/]218.2.2.2 218.4.4.4
-[/880.net/]218.2.2.2 218.4.4.4
 [/8800.org/]218.2.2.2 218.4.4.4
 [/880022.com/]218.2.2.2 218.4.4.4
 [/880331.net/]218.2.2.2 218.4.4.4
@@ -8270,7 +8260,6 @@ https://dns.google/dns-query
 [/987you.com/]218.2.2.2 218.4.4.4
 [/98809.com/]218.2.2.2 218.4.4.4
 [/98892.com/]218.2.2.2 218.4.4.4
-[/988dns.com/]218.2.2.2 218.4.4.4
 [/988sl.com/]218.2.2.2 218.4.4.4
 [/9891.com/]218.2.2.2 218.4.4.4
 [/989198.com/]218.2.2.2 218.4.4.4
@@ -10078,7 +10067,6 @@ https://dns.google/dns-query
 [/aixue.net/]218.2.2.2 218.4.4.4
 [/aixuebanban.com/]218.2.2.2 218.4.4.4
 [/aixueche.com/]218.2.2.2 218.4.4.4
-[/aixuedai.com/]218.2.2.2 218.4.4.4
 [/aixuejun.com/]218.2.2.2 218.4.4.4
 [/aixuekku.com/]218.2.2.2 218.4.4.4
 [/aixuetang.com/]218.2.2.2 218.4.4.4
@@ -10110,7 +10098,6 @@ https://dns.google/dns-query
 [/aiyong.work/]218.2.2.2 218.4.4.4
 [/aiyongaiwan.com/]218.2.2.2 218.4.4.4
 [/aiyoubucuo.com/]218.2.2.2 218.4.4.4
-[/aiyoumi.com/]218.2.2.2 218.4.4.4
 [/aiyouxi.com/]218.2.2.2 218.4.4.4
 [/aiyouzj.com/]218.2.2.2 218.4.4.4
 [/aiyoweia.com/]218.2.2.2 218.4.4.4
@@ -10610,7 +10597,6 @@ https://dns.google/dns-query
 [/allmei.com/]218.2.2.2 218.4.4.4
 [/allnow.com/]218.2.2.2 218.4.4.4
 [/alloyteam.com/]218.2.2.2 218.4.4.4
-[/allpay.xin/]218.2.2.2 218.4.4.4
 [/allpayx.com/]218.2.2.2 218.4.4.4
 [/allpku.com/]218.2.2.2 218.4.4.4
 [/allposs.com/]218.2.2.2 218.4.4.4
@@ -11551,7 +11537,6 @@ https://dns.google/dns-query
 [/aqd-tv.com/]218.2.2.2 218.4.4.4
 [/aqdcdn.com/]218.2.2.2 218.4.4.4
 [/aqdesk.com/]218.2.2.2 218.4.4.4
-[/aqdstatic.com/]218.2.2.2 218.4.4.4
 [/aqdtgc.com/]218.2.2.2 218.4.4.4
 [/aqee.net/]218.2.2.2 218.4.4.4
 [/aqfen.com/]218.2.2.2 218.4.4.4
@@ -13353,7 +13338,6 @@ https://dns.google/dns-query
 [/baozy.com/]218.2.2.2 218.4.4.4
 [/baping.com/]218.2.2.2 218.4.4.4
 [/baqi28.com/]218.2.2.2 218.4.4.4
-[/baqiu.com/]218.2.2.2 218.4.4.4
 [/barjiang.com/]218.2.2.2 218.4.4.4
 [/barlosi.com/]218.2.2.2 218.4.4.4
 [/barman.vip/]218.2.2.2 218.4.4.4
@@ -23201,7 +23185,6 @@ https://dns.google/dns-query
 [/colinker.com/]218.2.2.2 218.4.4.4
 [/colipu.com/]218.2.2.2 218.4.4.4
 [/collaborate.download.prss.microsoft.com/]218.2.2.2 218.4.4.4
-[/collaborateppe.download.prss.microsoft.com/]218.2.2.2 218.4.4.4
 [/collect-med.com/]218.2.2.2 218.4.4.4
 [/college-ing.com/]218.2.2.2 218.4.4.4
 [/college.globalsign.com/]218.2.2.2 218.4.4.4
@@ -24293,7 +24276,6 @@ https://dns.google/dns-query
 [/crazymoneys.com/]218.2.2.2 218.4.4.4
 [/crazyones.world/]218.2.2.2 218.4.4.4
 [/crazyphper.com/]218.2.2.2 218.4.4.4
-[/crazypm.com/]218.2.2.2 218.4.4.4
 [/crazyrtc.com/]218.2.2.2 218.4.4.4
 [/crazywong.com/]218.2.2.2 218.4.4.4
 [/crbbg.com/]218.2.2.2 218.4.4.4
@@ -25527,7 +25509,6 @@ https://dns.google/dns-query
 [/d99net.net/]218.2.2.2 218.4.4.4
 [/d9af5a60.edmonst.net/]218.2.2.2 218.4.4.4
 [/d9b5cc7f82ccfc18.com/]218.2.2.2 218.4.4.4
-[/d9j8.com/]218.2.2.2 218.4.4.4
 [/d9js.com/]218.2.2.2 218.4.4.4
 [/d9k99.com/]218.2.2.2 218.4.4.4
 [/d9ym.com/]218.2.2.2 218.4.4.4
@@ -27580,6 +27561,7 @@ https://dns.google/dns-query
 [/discuzfans.net/]218.2.2.2 218.4.4.4
 [/discuzlab.com/]218.2.2.2 218.4.4.4
 [/disenjn.com/]218.2.2.2 218.4.4.4
+[/dishang.com/]218.2.2.2 218.4.4.4
 [/dishen.com/]218.2.2.2 218.4.4.4
 [/dishuge.com/]218.2.2.2 218.4.4.4
 [/dishuizhijia.com/]218.2.2.2 218.4.4.4
@@ -30463,7 +30445,6 @@ https://dns.google/dns-query
 [/ejoy365hk.com/]218.2.2.2 218.4.4.4
 [/ejrfood.com/]218.2.2.2 218.4.4.4
 [/ejsoon.win/]218.2.2.2 218.4.4.4
-[/ejtsyc.com/]218.2.2.2 218.4.4.4
 [/eju.com/]218.2.2.2 218.4.4.4
 [/ejuhome.com/]218.2.2.2 218.4.4.4
 [/ejustcn.com/]218.2.2.2 218.4.4.4
@@ -31412,7 +31393,6 @@ https://dns.google/dns-query
 [/ewu.cc/]218.2.2.2 218.4.4.4
 [/ewuzhen.com/]218.2.2.2 218.4.4.4
 [/ewytek.com/]218.2.2.2 218.4.4.4
-[/ewzqsyuc.link/]218.2.2.2 218.4.4.4
 [/ex-silver.com/]218.2.2.2 218.4.4.4
 [/ex-starch.com/]218.2.2.2 218.4.4.4
 [/ex360.com/]218.2.2.2 218.4.4.4
@@ -33893,7 +33873,6 @@ https://dns.google/dns-query
 [/ftp.pet/]218.2.2.2 218.4.4.4
 [/ftsafe.com/]218.2.2.2 218.4.4.4
 [/ftsfund.com/]218.2.2.2 218.4.4.4
-[/ftsup.com/]218.2.2.2 218.4.4.4
 [/ftswcc.com/]218.2.2.2 218.4.4.4
 [/fttrs.com/]218.2.2.2 218.4.4.4
 [/ftuan.com/]218.2.2.2 218.4.4.4
@@ -34958,7 +34937,6 @@ https://dns.google/dns-query
 [/gccmgw.com/]218.2.2.2 218.4.4.4
 [/gccrcw.com/]218.2.2.2 218.4.4.4
 [/gcdcrs.com/]218.2.2.2 218.4.4.4
-[/gcexlab3.com/]218.2.2.2 218.4.4.4
 [/gcgd.net/]218.2.2.2 218.4.4.4
 [/gchao.com/]218.2.2.2 218.4.4.4
 [/gchbs.com/]218.2.2.2 218.4.4.4
@@ -35502,7 +35480,6 @@ https://dns.google/dns-query
 [/gdzqrz.com/]218.2.2.2 218.4.4.4
 [/gdzrlj.com/]218.2.2.2 218.4.4.4
 [/gdzs2018.cc/]218.2.2.2 218.4.4.4
-[/gdzs2018.vip/]218.2.2.2 218.4.4.4
 [/gdzskj.tech/]218.2.2.2 218.4.4.4
 [/gdzsxx.com/]218.2.2.2 218.4.4.4
 [/gdztbz.com/]218.2.2.2 218.4.4.4
@@ -35846,7 +35823,6 @@ https://dns.google/dns-query
 [/gfnormal05ap.com/]218.2.2.2 218.4.4.4
 [/gfnormal05aq.com/]218.2.2.2 218.4.4.4
 [/gfnormal05ar.com/]218.2.2.2 218.4.4.4
-[/gfnormal06ai.com/]218.2.2.2 218.4.4.4
 [/gfnormal06as.com/]218.2.2.2 218.4.4.4
 [/gfnormal06at.com/]218.2.2.2 218.4.4.4
 [/gfnormal07ac.com/]218.2.2.2 218.4.4.4
@@ -36038,7 +36014,6 @@ https://dns.google/dns-query
 [/ghoxz.com/]218.2.2.2 218.4.4.4
 [/ghparking.com/]218.2.2.2 218.4.4.4
 [/ghpepower.com/]218.2.2.2 218.4.4.4
-[/ghproxy.cc/]218.2.2.2 218.4.4.4
 [/ghpym.com/]218.2.2.2 218.4.4.4
 [/ghrepower.com/]218.2.2.2 218.4.4.4
 [/ghrlib.com/]218.2.2.2 218.4.4.4
@@ -38209,7 +38184,6 @@ https://dns.google/dns-query
 [/gxawjmy.com/]218.2.2.2 218.4.4.4
 [/gxaxjy.com/]218.2.2.2 218.4.4.4
 [/gxaxpc.com/]218.2.2.2 218.4.4.4
-[/gxb.icu/]218.2.2.2 218.4.4.4
 [/gxbaichen.com/]218.2.2.2 218.4.4.4
 [/gxbaidu.net/]218.2.2.2 218.4.4.4
 [/gxbaidutg.com/]218.2.2.2 218.4.4.4
@@ -39579,7 +39553,6 @@ https://dns.google/dns-query
 [/gxxyhwhcb.com/]218.2.2.2 218.4.4.4
 [/gxxyrbc.com/]218.2.2.2 218.4.4.4
 [/gxxyybc.com/]218.2.2.2 218.4.4.4
-[/gxxyydl.com/]218.2.2.2 218.4.4.4
 [/gxxyzx.com/]218.2.2.2 218.4.4.4
 [/gxxzbjy.com/]218.2.2.2 218.4.4.4
 [/gxxzbzh.com/]218.2.2.2 218.4.4.4
@@ -44189,7 +44162,6 @@ https://dns.google/dns-query
 [/hojonn.com/]218.2.2.2 218.4.4.4
 [/hok5v5.com/]218.2.2.2 218.4.4.4
 [/hokai.com/]218.2.2.2 218.4.4.4
-[/hokori.online/]218.2.2.2 218.4.4.4
 [/hokparts.com/]218.2.2.2 218.4.4.4
 [/holder-pharm.com/]218.2.2.2 218.4.4.4
 [/holdhr.com/]218.2.2.2 218.4.4.4
@@ -46970,7 +46942,6 @@ https://dns.google/dns-query
 [/hzins.net/]218.2.2.2 218.4.4.4
 [/hzj7.com/]218.2.2.2 218.4.4.4
 [/hzjbzg.com/]218.2.2.2 218.4.4.4
-[/hzjcbg.com/]218.2.2.2 218.4.4.4
 [/hzjcp.com/]218.2.2.2 218.4.4.4
 [/hzjcqczl.com/]218.2.2.2 218.4.4.4
 [/hzjcxh.com/]218.2.2.2 218.4.4.4
@@ -47897,7 +47868,6 @@ https://dns.google/dns-query
 [/idianchou.com/]218.2.2.2 218.4.4.4
 [/idianfa.com/]218.2.2.2 218.4.4.4
 [/idiankj.com/]218.2.2.2 218.4.4.4
-[/idianshijia.com/]218.2.2.2 218.4.4.4
 [/idiaoyan.com/]218.2.2.2 218.4.4.4
 [/idigi.net/]218.2.2.2 218.4.4.4
 [/idingju.com/]218.2.2.2 218.4.4.4
@@ -51492,7 +51462,6 @@ https://dns.google/dns-query
 [/jikexueyuan.com/]218.2.2.2 218.4.4.4
 [/jikipedia.com/]218.2.2.2 218.4.4.4
 [/jikstatic.com/]218.2.2.2 218.4.4.4
-[/jikuai.work/]218.2.2.2 218.4.4.4
 [/jilailawyer.com/]218.2.2.2 218.4.4.4
 [/jilaoshi.com/]218.2.2.2 218.4.4.4
 [/jili20.com/]218.2.2.2 218.4.4.4
@@ -52448,7 +52417,6 @@ https://dns.google/dns-query
 [/jknanotech.com/]218.2.2.2 218.4.4.4
 [/jkouu.com/]218.2.2.2 218.4.4.4
 [/jkpan.cc/]218.2.2.2 218.4.4.4
-[/jkpj.com/]218.2.2.2 218.4.4.4
 [/jkqdl.com/]218.2.2.2 218.4.4.4
 [/jkt-tencentclb.cloud/]218.2.2.2 218.4.4.4
 [/jkt-tencentclb.com/]218.2.2.2 218.4.4.4
@@ -57047,6 +57015,7 @@ https://dns.google/dns-query
 [/laizi.net/]218.2.2.2 218.4.4.4
 [/lajoson.com/]218.2.2.2 218.4.4.4
 [/lakala.com/]218.2.2.2 218.4.4.4
+[/lakecn.com/]218.2.2.2 218.4.4.4
 [/lalaba.com/]218.2.2.2 218.4.4.4
 [/lalavision.com/]218.2.2.2 218.4.4.4
 [/lalawaimai.com/]218.2.2.2 218.4.4.4
@@ -59416,7 +59385,6 @@ https://dns.google/dns-query
 [/ljkangyang.com/]218.2.2.2 218.4.4.4
 [/ljkfdx.com/]218.2.2.2 218.4.4.4
 [/ljlcd.com/]218.2.2.2 218.4.4.4
-[/ljlmdns.com/]218.2.2.2 218.4.4.4
 [/ljlqw.com/]218.2.2.2 218.4.4.4
 [/ljmeng.site/]218.2.2.2 218.4.4.4
 [/ljmyy120.com/]218.2.2.2 218.4.4.4
@@ -59596,7 +59564,6 @@ https://dns.google/dns-query
 [/lnldsw.com/]218.2.2.2 218.4.4.4
 [/lnlon-zdh.com/]218.2.2.2 218.4.4.4
 [/lnlotto.com/]218.2.2.2 218.4.4.4
-[/lnme1q1qa.com/]218.2.2.2 218.4.4.4
 [/lnmtc.com/]218.2.2.2 218.4.4.4
 [/lnmu3h.com/]218.2.2.2 218.4.4.4
 [/lnnoo.com/]218.2.2.2 218.4.4.4
@@ -60121,7 +60088,6 @@ https://dns.google/dns-query
 [/lsit.net/]218.2.2.2 218.4.4.4
 [/lsjgcx.com/]218.2.2.2 218.4.4.4
 [/lsjiancai.com/]218.2.2.2 218.4.4.4
-[/lsjkj.com/]218.2.2.2 218.4.4.4
 [/lsjlp8.com/]218.2.2.2 218.4.4.4
 [/lsjnwxly.com/]218.2.2.2 218.4.4.4
 [/lsjo.com/]218.2.2.2 218.4.4.4
@@ -60509,7 +60475,6 @@ https://dns.google/dns-query
 [/luxtarget.com/]218.2.2.2 218.4.4.4
 [/luxuanart.com/]218.2.2.2 218.4.4.4
 [/luxuqing.com/]218.2.2.2 218.4.4.4
-[/luxury2008.com/]218.2.2.2 218.4.4.4
 [/luxurybrandmall.com/]218.2.2.2 218.4.4.4
 [/luxurychina.org/]218.2.2.2 218.4.4.4
 [/luxurymany.com/]218.2.2.2 218.4.4.4
@@ -62687,7 +62652,6 @@ https://dns.google/dns-query
 [/metroshield.com/]218.2.2.2 218.4.4.4
 [/metrowatch.net/]218.2.2.2 218.4.4.4
 [/metstr.com/]218.2.2.2 218.4.4.4
-[/metword.co/]218.2.2.2 218.4.4.4
 [/meu95otw4967t.com/]218.2.2.2 218.4.4.4
 [/meuicat.com/]218.2.2.2 218.4.4.4
 [/meutu.com/]218.2.2.2 218.4.4.4
@@ -64147,7 +64111,6 @@ https://dns.google/dns-query
 [/mounriver.com/]218.2.2.2 218.4.4.4
 [/mountor.net/]218.2.2.2 218.4.4.4
 [/mounui.com/]218.2.2.2 218.4.4.4
-[/mousesquadca.org/]218.2.2.2 218.4.4.4
 [/mousycoder.com/]218.2.2.2 218.4.4.4
 [/moutaichina.com/]218.2.2.2 218.4.4.4
 [/mova-tech.com/]218.2.2.2 218.4.4.4
@@ -64295,7 +64258,6 @@ https://dns.google/dns-query
 [/msd-facing.com/]218.2.2.2 218.4.4.4
 [/msddp.com/]218.2.2.2 218.4.4.4
 [/msdkpass.com/]218.2.2.2 218.4.4.4
-[/msdn.download.prss.microsoft.com/]218.2.2.2 218.4.4.4
 [/msdnwogaosuni.com/]218.2.2.2 218.4.4.4
 [/msdnxitong.com/]218.2.2.2 218.4.4.4
 [/msdpmarathon.com/]218.2.2.2 218.4.4.4
@@ -65669,7 +65631,6 @@ https://dns.google/dns-query
 [/neitui.com/]218.2.2.2 218.4.4.4
 [/neituixiaowangzi.com/]218.2.2.2 218.4.4.4
 [/neixiong8.net/]218.2.2.2 218.4.4.4
-[/neko.pub/]218.2.2.2 218.4.4.4
 [/nekoarch.cc/]218.2.2.2 218.4.4.4
 [/nellit.info/]218.2.2.2 218.4.4.4
 [/nellit.net/]218.2.2.2 218.4.4.4
@@ -67591,7 +67552,6 @@ https://dns.google/dns-query
 [/nuanxinhm.com/]218.2.2.2 218.4.4.4
 [/nuanyuehanxing.com/]218.2.2.2 218.4.4.4
 [/nubb.com/]218.2.2.2 218.4.4.4
-[/nubia.cc/]218.2.2.2 218.4.4.4
 [/nubia.com/]218.2.2.2 218.4.4.4
 [/nubia.mobi/]218.2.2.2 218.4.4.4
 [/nucc.com/]218.2.2.2 218.4.4.4
@@ -67907,7 +67867,6 @@ https://dns.google/dns-query
 [/ocsjs.com/]218.2.2.2 218.4.4.4
 [/ocsp.globalsign.com/]218.2.2.2 218.4.4.4
 [/ocsp.pki.goog/]218.2.2.2 218.4.4.4
-[/ocsp.us.cdnetworks.com/]218.2.2.2 218.4.4.4
 [/ocsp2.globalsign.com/]218.2.2.2 218.4.4.4
 [/ocssaas.com/]218.2.2.2 218.4.4.4
 [/oct-asia.com/]218.2.2.2 218.4.4.4
@@ -69277,7 +69236,6 @@ https://dns.google/dns-query
 [/parsein.com/]218.2.2.2 218.4.4.4
 [/partinchina.com/]218.2.2.2 218.4.4.4
 [/partner-group.com/]218.2.2.2 218.4.4.4
-[/partner.cdnetworks.com/]218.2.2.2 218.4.4.4
 [/partnerboost.com/]218.2.2.2 218.4.4.4
 [/party68.com/]218.2.2.2 218.4.4.4
 [/pasertech.com/]218.2.2.2 218.4.4.4
@@ -69426,7 +69384,6 @@ https://dns.google/dns-query
 [/pcsfc.com/]218.2.2.2 218.4.4.4
 [/pcshou.com/]218.2.2.2 218.4.4.4
 [/pct86.com/]218.2.2.2 218.4.4.4
-[/pctutu.net/]218.2.2.2 218.4.4.4
 [/pctvx.com/]218.2.2.2 218.4.4.4
 [/pcw365.com/]218.2.2.2 218.4.4.4
 [/pcwatch.com/]218.2.2.2 218.4.4.4
@@ -70542,7 +70499,6 @@ https://dns.google/dns-query
 [/pp1o.com/]218.2.2.2 218.4.4.4
 [/pp25.com/]218.2.2.2 218.4.4.4
 [/pp250.com/]218.2.2.2 218.4.4.4
-[/pp30.com/]218.2.2.2 218.4.4.4
 [/pp365.com/]218.2.2.2 218.4.4.4
 [/pp373.com/]218.2.2.2 218.4.4.4
 [/pp51.com/]218.2.2.2 218.4.4.4
@@ -70597,7 +70553,6 @@ https://dns.google/dns-query
 [/pppet.net/]218.2.2.2 218.4.4.4
 [/pppie.com/]218.2.2.2 218.4.4.4
 [/pppiii.com/]218.2.2.2 218.4.4.4
-[/pppoevps.com/]218.2.2.2 218.4.4.4
 [/ppppic.com/]218.2.2.2 218.4.4.4
 [/ppppoints.com/]218.2.2.2 218.4.4.4
 [/ppqrrs.com/]218.2.2.2 218.4.4.4
@@ -72423,7 +72378,6 @@ https://dns.google/dns-query
 [/qiyuanai.com/]218.2.2.2 218.4.4.4
 [/qiyuange.com/]218.2.2.2 218.4.4.4
 [/qiyuanxuetang.net/]218.2.2.2 218.4.4.4
-[/qiyucloud.com/]218.2.2.2 218.4.4.4
 [/qiyuebio.com/]218.2.2.2 218.4.4.4
 [/qiyuesuo.com/]218.2.2.2 218.4.4.4
 [/qiyujiasu.com/]218.2.2.2 218.4.4.4
@@ -74792,7 +74746,6 @@ https://dns.google/dns-query
 [/rollupjs.com/]218.2.2.2 218.4.4.4
 [/rom100.com/]218.2.2.2 218.4.4.4
 [/romantic-ltd.com/]218.2.2.2 218.4.4.4
-[/romantic214.com/]218.2.2.2 218.4.4.4
 [/romens.cloud/]218.2.2.2 218.4.4.4
 [/romhui.com/]218.2.2.2 218.4.4.4
 [/romielf.com/]218.2.2.2 218.4.4.4
@@ -75016,7 +74969,6 @@ https://dns.google/dns-query
 [/rslg-china.com/]218.2.2.2 218.4.4.4
 [/rsm.download.prss.microsoft.com/]218.2.2.2 218.4.4.4
 [/rsmods.cc/]218.2.2.2 218.4.4.4
-[/rsmods.me/]218.2.2.2 218.4.4.4
 [/rsmods.net/]218.2.2.2 218.4.4.4
 [/rsnschina.com/]218.2.2.2 218.4.4.4
 [/rsplcdcs.com/]218.2.2.2 218.4.4.4
@@ -75081,7 +75033,6 @@ https://dns.google/dns-query
 [/rtxuc.com/]218.2.2.2 218.4.4.4
 [/rtyxpt.com/]218.2.2.2 218.4.4.4
 [/rtyy.com/]218.2.2.2 218.4.4.4
-[/ru5sq.com/]218.2.2.2 218.4.4.4
 [/ruan.cloud/]218.2.2.2 218.4.4.4
 [/ruanchaomin.com/]218.2.2.2 218.4.4.4
 [/ruanduo.com/]218.2.2.2 218.4.4.4
@@ -75752,7 +75703,6 @@ https://dns.google/dns-query
 [/sanlianpump.com/]218.2.2.2 218.4.4.4
 [/sanligm.com/]218.2.2.2 218.4.4.4
 [/sanlitowel.com/]218.2.2.2 218.4.4.4
-[/sanliwenhua.com/]218.2.2.2 218.4.4.4
 [/sanlovalve.com/]218.2.2.2 218.4.4.4
 [/sanmanuela.com/]218.2.2.2 218.4.4.4
 [/sanmanuela.net/]218.2.2.2 218.4.4.4
@@ -78399,7 +78349,6 @@ https://dns.google/dns-query
 [/shhyhy.com/]218.2.2.2 218.4.4.4
 [/shhzcj.com/]218.2.2.2 218.4.4.4
 [/shi-ming.com/]218.2.2.2 218.4.4.4
-[/shiabank.com/]218.2.2.2 218.4.4.4
 [/shianzhixuan.com/]218.2.2.2 218.4.4.4
 [/shibaili.com/]218.2.2.2 218.4.4.4
 [/shibangchina.com/]218.2.2.2 218.4.4.4
@@ -82543,7 +82492,6 @@ https://dns.google/dns-query
 [/surely.cool/]218.2.2.2 218.4.4.4
 [/surerp.com/]218.2.2.2 218.4.4.4
 [/surface-microsoftstore.com/]218.2.2.2 218.4.4.4
-[/surface.download.prss.microsoft.com/]218.2.2.2 218.4.4.4
 [/surface.downloads.prss.microsoft.com/]218.2.2.2 218.4.4.4
 [/surfacetreatmentgroup.com/]218.2.2.2 218.4.4.4
 [/surfcg.com/]218.2.2.2 218.4.4.4
@@ -84500,7 +84448,6 @@ https://dns.google/dns-query
 [/taomanhua.com/]218.2.2.2 218.4.4.4
 [/taomee.com/]218.2.2.2 218.4.4.4
 [/taomeixie.com/]218.2.2.2 218.4.4.4
-[/taomike.com/]218.2.2.2 218.4.4.4
 [/taoming.com/]218.2.2.2 218.4.4.4
 [/taomingshi.com/]218.2.2.2 218.4.4.4
 [/taomingyan.com/]218.2.2.2 218.4.4.4
@@ -84637,7 +84584,6 @@ https://dns.google/dns-query
 [/tazts.com/]218.2.2.2 218.4.4.4
 [/tb-whatsapp.com/]218.2.2.2 218.4.4.4
 [/tb.biz/]218.2.2.2 218.4.4.4
-[/tb4gv2cp5z.com/]218.2.2.2 218.4.4.4
 [/tb58.net/]218.2.2.2 218.4.4.4
 [/tbaas.tech/]218.2.2.2 218.4.4.4
 [/tbadc.com/]218.2.2.2 218.4.4.4
@@ -85440,7 +85386,6 @@ https://dns.google/dns-query
 [/test-cignacmb.com/]218.2.2.2 218.4.4.4
 [/test-relay-service.djicdn.com/]218.2.2.2 218.4.4.4
 [/test.codata.lenovo.com/]218.2.2.2 218.4.4.4
-[/test.qi.lenovo.com/]218.2.2.2 218.4.4.4
 [/testbird.com/]218.2.2.2 218.4.4.4
 [/testcoo.com/]218.2.2.2 218.4.4.4
 [/testeb.com/]218.2.2.2 218.4.4.4
@@ -88289,7 +88234,6 @@ https://dns.google/dns-query
 [/tyread.com/]218.2.2.2 218.4.4.4
 [/tysih.com/]218.2.2.2 218.4.4.4
 [/tysj365.com/]218.2.2.2 218.4.4.4
-[/tyst.cc/]218.2.2.2 218.4.4.4
 [/tyszy.com/]218.2.2.2 218.4.4.4
 [/tyt.net/]218.2.2.2 218.4.4.4
 [/tytgigty.com/]218.2.2.2 218.4.4.4
@@ -88731,7 +88675,6 @@ https://dns.google/dns-query
 [/uitab.com/]218.2.2.2 218.4.4.4
 [/uitool.net/]218.2.2.2 218.4.4.4
 [/uiu.cc/]218.2.2.2 218.4.4.4
-[/uiwow.com/]218.2.2.2 218.4.4.4
 [/ujakn.com/]218.2.2.2 218.4.4.4
 [/ujia007.com/]218.2.2.2 218.4.4.4
 [/ujian.cc/]218.2.2.2 218.4.4.4
@@ -88757,7 +88700,6 @@ https://dns.google/dns-query
 [/ukin-tech.com/]218.2.2.2 218.4.4.4
 [/ukingtech.com/]218.2.2.2 218.4.4.4
 [/ukluhu.com/]218.2.2.2 218.4.4.4
-[/ukongm.com/]218.2.2.2 218.4.4.4
 [/ukonline2000.com/]218.2.2.2 218.4.4.4
 [/ukoo.net/]218.2.2.2 218.4.4.4
 [/ukosgolfcart.com/]218.2.2.2 218.4.4.4
@@ -89046,7 +88988,6 @@ https://dns.google/dns-query
 [/upanshadu.com/]218.2.2.2 218.4.4.4
 [/upantool.com/]218.2.2.2 218.4.4.4
 [/upashance.com/]218.2.2.2 218.4.4.4
-[/upbiao.com/]218.2.2.2 218.4.4.4
 [/upbz.net/]218.2.2.2 218.4.4.4
 [/upcave.com/]218.2.2.2 218.4.4.4
 [/upcd.org/]218.2.2.2 218.4.4.4
@@ -92058,7 +91999,6 @@ https://dns.google/dns-query
 [/wenryxu.com/]218.2.2.2 218.4.4.4
 [/wensang.com/]218.2.2.2 218.4.4.4
 [/wenshaktv.com/]218.2.2.2 218.4.4.4
-[/wenshannet.com/]218.2.2.2 218.4.4.4
 [/wenshen.net/]218.2.2.2 218.4.4.4
 [/wenshendaka.com/]218.2.2.2 218.4.4.4
 [/wenshenxiu.com/]218.2.2.2 218.4.4.4
@@ -93238,7 +93178,6 @@ https://dns.google/dns-query
 [/wmidgroup.com/]218.2.2.2 218.4.4.4
 [/wmimg.com/]218.2.2.2 218.4.4.4
 [/wming.com/]218.2.2.2 218.4.4.4
-[/wmintl.com/]218.2.2.2 218.4.4.4
 [/wmiyx.com/]218.2.2.2 218.4.4.4
 [/wmjk.net/]218.2.2.2 218.4.4.4
 [/wmjrc.com/]218.2.2.2 218.4.4.4
@@ -93559,7 +93498,6 @@ https://dns.google/dns-query
 [/worldpathclinic.com/]218.2.2.2 218.4.4.4
 [/worldpowerliftingchina.com/]218.2.2.2 218.4.4.4
 [/worldrobotconference.com/]218.2.2.2 218.4.4.4
-[/worldsteel.net/]218.2.2.2 218.4.4.4
 [/worldwarner.com/]218.2.2.2 218.4.4.4
 [/worldwayhk.com/]218.2.2.2 218.4.4.4
 [/worldwu.com/]218.2.2.2 218.4.4.4
@@ -95529,7 +95467,6 @@ https://dns.google/dns-query
 [/xiangpi.com/]218.2.2.2 218.4.4.4
 [/xiangqiai.com/]218.2.2.2 218.4.4.4
 [/xiangqianpos.com/]218.2.2.2 218.4.4.4
-[/xiangqigame.com/]218.2.2.2 218.4.4.4
 [/xiangqin7.com/]218.2.2.2 218.4.4.4
 [/xiangqishan.com/]218.2.2.2 218.4.4.4
 [/xiangqu.com/]218.2.2.2 218.4.4.4
@@ -95637,7 +95574,6 @@ https://dns.google/dns-query
 [/xianyuyouxi.com/]218.2.2.2 218.4.4.4
 [/xianzhanget.com/]218.2.2.2 218.4.4.4
 [/xianzhi.net/]218.2.2.2 218.4.4.4
-[/xianzhice.com/]218.2.2.2 218.4.4.4
 [/xianzhid.com/]218.2.2.2 218.4.4.4
 [/xianzhongwang.com/]218.2.2.2 218.4.4.4
 [/xianzidaer.com/]218.2.2.2 218.4.4.4
@@ -95810,7 +95746,6 @@ https://dns.google/dns-query
 [/xiaoji001.com/]218.2.2.2 218.4.4.4
 [/xiaojiaokeji.com/]218.2.2.2 218.4.4.4
 [/xiaojiaoyar.com/]218.2.2.2 218.4.4.4
-[/xiaojiaoyu.com/]218.2.2.2 218.4.4.4
 [/xiaojiaoyu100.com/]218.2.2.2 218.4.4.4
 [/xiaojing.work/]218.2.2.2 218.4.4.4
 [/xiaojing360.com/]218.2.2.2 218.4.4.4
@@ -96507,7 +96442,6 @@ https://dns.google/dns-query
 [/xingtangzp.com/]218.2.2.2 218.4.4.4
 [/xingtu.com/]218.2.2.2 218.4.4.4
 [/xingtui520.com/]218.2.2.2 218.4.4.4
-[/xinguad.com/]218.2.2.2 218.4.4.4
 [/xinguangjian.com/]218.2.2.2 218.4.4.4
 [/xinguge.com/]218.2.2.2 218.4.4.4
 [/xinguida.com/]218.2.2.2 218.4.4.4
@@ -97344,7 +97278,6 @@ https://dns.google/dns-query
 [/xmfish.com/]218.2.2.2 218.4.4.4
 [/xmfls.net/]218.2.2.2 218.4.4.4
 [/xmfunny.com/]218.2.2.2 218.4.4.4
-[/xmfxgjzx.com/]218.2.2.2 218.4.4.4
 [/xmgd.com/]218.2.2.2 218.4.4.4
 [/xmgps.com/]218.2.2.2 218.4.4.4
 [/xmgsd.com/]218.2.2.2 218.4.4.4
@@ -97521,7 +97454,6 @@ https://dns.google/dns-query
 [/xn--9wy264ea.xn--6qq986b3xl/]218.2.2.2 218.4.4.4
 [/xn--api-ot5f948r.xn--3ds443g/]218.2.2.2 218.4.4.4
 [/xn--app-z69er1jg6opx1e.xn--5tzm5g/]218.2.2.2 218.4.4.4
-[/xn--b0t462i.com/]218.2.2.2 218.4.4.4
 [/xn--b0tp7p3met2a.com/]218.2.2.2 218.4.4.4
 [/xn--b0tp7p3met2a.net/]218.2.2.2 218.4.4.4
 [/xn--bjq584at06c.shop/]218.2.2.2 218.4.4.4
@@ -97635,7 +97567,6 @@ https://dns.google/dns-query
 [/xn--tfr181fg2az43a.com/]218.2.2.2 218.4.4.4
 [/xn--tkr55q2oa097dyxe209c.com/]218.2.2.2 218.4.4.4
 [/xn--tlq092au7hsi3a.com/]218.2.2.2 218.4.4.4
-[/xn--tlqz3aj77agil76ww4ni2k.com/]218.2.2.2 218.4.4.4
 [/xn--tqq89g2tjj5x8xs.com/]218.2.2.2 218.4.4.4
 [/xn--uis47lp2cp2g.xn--3bst00m/]218.2.2.2 218.4.4.4
 [/xn--vcsu51b3zccpm.com/]218.2.2.2 218.4.4.4
@@ -104629,7 +104560,6 @@ https://dns.google/dns-query
 [/zgxmlsp.com/]218.2.2.2 218.4.4.4
 [/zgxnnews.com/]218.2.2.2 218.4.4.4
 [/zgxrjy.com/]218.2.2.2 218.4.4.4
-[/zgxsczdldak.com/]218.2.2.2 218.4.4.4
 [/zgxue.com/]218.2.2.2 218.4.4.4
 [/zgxytc.com/]218.2.2.2 218.4.4.4
 [/zgxzhjx.com/]218.2.2.2 218.4.4.4
@@ -105025,7 +104955,6 @@ https://dns.google/dns-query
 [/zhenggui.com/]218.2.2.2 218.4.4.4
 [/zhengguzhishen.com/]218.2.2.2 218.4.4.4
 [/zhenghai-ht.com/]218.2.2.2 218.4.4.4
-[/zhenghangplc.com/]218.2.2.2 218.4.4.4
 [/zhenghangyq.net/]218.2.2.2 218.4.4.4
 [/zhenghe.biz/]218.2.2.2 218.4.4.4
 [/zhenghewuye.com/]218.2.2.2 218.4.4.4
@@ -105773,7 +105702,6 @@ https://dns.google/dns-query
 [/zhongzhenjiaoyu.com/]218.2.2.2 218.4.4.4
 [/zhongzhensen.com/]218.2.2.2 218.4.4.4
 [/zhongzhi-faqian.com/]218.2.2.2 218.4.4.4
-[/zhongzhide.com/]218.2.2.2 218.4.4.4
 [/zhongzhifaqian.com/]218.2.2.2 218.4.4.4
 [/zhongzhiiov.com/]218.2.2.2 218.4.4.4
 [/zhongzhilin.com/]218.2.2.2 218.4.4.4
