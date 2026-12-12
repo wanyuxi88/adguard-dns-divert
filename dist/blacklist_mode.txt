@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式
-# 自动生成于 2026-12-11 13:10:21
+# 自动生成于 2026-12-12 13:17:32
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国外域名规则（共 4705 个域名）
+# 国外域名规则（共 4707 个域名）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/0rz.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -608,6 +608,7 @@
 [/businessinsider.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/businesstoday.com.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/busu.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/buygpt.pro/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/buzzorange.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/buzzsprout.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/bvpn.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -863,6 +864,7 @@
 [/cofacts.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/coffeemanga.to/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/cognito-identity.us-east-1.amazonaws.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/cohere.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/coinbase.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/coinbene.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/coinex.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
