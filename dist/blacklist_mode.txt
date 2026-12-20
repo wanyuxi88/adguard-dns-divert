@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式
-# 自动生成于 2026-12-19 03:29:35
+# 自动生成于 2026-12-20 03:10:58
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -17,7 +17,7 @@
 [/tieba.baidu.com/]https://dns.alidns.com/dns-query https://doh.360.cn/dns-query 223.5.5.5 119.29.29.29
 
 #==================================================
-# 国外域名规则（共 4708 个域名）
+# 国外域名规则（共 4711 个域名）
 #==================================================
 [/000webhost.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/0rz.tw/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -1188,6 +1188,7 @@
 [/eevpn.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/efksoft.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/efukt.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/ehgt.org/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/eic-av.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/eireinikotaerukai.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/eksisozluk.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -2255,6 +2256,7 @@
 [/itemfix.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/itiger.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/itigerup.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/itsacg.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/itshidden.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/itv.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/itvpnpmobile-a.akamaihd.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
@@ -2880,6 +2882,7 @@
 [/nfscofficial.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nftstorage.link/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nga.mil/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
+[/nhentai.com/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nhentai.net/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nic.cz.cc/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
 [/nic.gov/]https://dns.cloudflare.com/dns-query https://dns.google/dns-query
